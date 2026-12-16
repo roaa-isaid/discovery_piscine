@@ -1,15 +1,10 @@
 #!/usr/bin/env python3
 
-a = float(input("Give me the first number: "))
-b = float(input("Give me the second number: "))
+number1 = int(input("Give me the first number: "))
+number2 = int(input("Give me the second number: "))
 
 print("Thank you!")
-print(f"{a:g} + {b:g} = {a + b:g}")
-print(f"{a:g} - {b:g} = {a - b:g}")
-
-if b != 0:
-    print(f"{a:g} / {b:g} = {a / b:g}")
-else:
-    print("Cannot divide by zero.")
-
-print(f"{a:g} * {b:g} = {a * b:g}")
+print(f"{number1} + {number2} = {number1 + number2}")
+print(f"{number1} - {number2} = {number1 - number2}")
+print(f"{number1} / {number2} = {number1 / number2}")
+print(f"{number1} * {number2} = {number1 * number2}")
